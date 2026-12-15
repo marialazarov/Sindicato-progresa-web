@@ -181,7 +181,7 @@ function pintarCartelDelMes() {
             <p class="cdm-fecha">${fechaTxt}</p>
             <h2><span class="cdm-siglas">${ev.siglas}</span> ${ev.nombre}</h2>
             <a class="btn btn-sm btn-primary" href="${e.pdf}" download="Cartel-${ev.clave}-Sindicato-Progresa.pdf"><i class="bi bi-download"></i> Descargar cartel</a>
-            <a class="cdm-link" href="carteles.html">Ver todos</a>
+            <a class="cdm-link" href="carteles">Ver todos</a>
         </div>`;
     caja.hidden = false;
     comprobarPdf(ev, caja);

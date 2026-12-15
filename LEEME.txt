@@ -1,0 +1,97 @@
+WEB DEL SINDICATO PROGRESA - CÓMO ACTUALIZARLA
+===============================================
+
+Esta carpeta es la web completa que está publicada en
+https://sindicato-progresa.com (alojada en one.com).
+Es una web sencilla: páginas .html, estilos .css, código .js,
+imágenes y PDF. No hay WordPress ni base de datos.
+
+
+1. QUÉ HAY EN CADA SITIO
+------------------------
+  index.html         Portada (quiénes somos, servicios, contacto...)
+  afiliacion.html    Afiliación y ficha online
+  calendario.html    Calendario laboral
+  legislacion.html   Legislación
+  convenios.html     Convenios
+  carteles.html      Carteles para descargar
+  crear-cartel.html  Zona administradores (crear carteles)
+  privacidad.html, cookies.html, aviso-legal.html   Textos legales
+
+  css/style.css      Colores, letras y diseño de toda la web
+  js/                Funcionamiento de la web:
+                       calendario.js            festivos de Madrid
+                       calendarios-ciudades.js  festivos de Valencia, Alicante, Cádiz y Albacete
+                       carteles.js              días importantes con cartel
+                       asistente.js             preguntas y respuestas del asistente
+  docs/              PDF que se descargan (fichas, carteles, calendarios)
+  img/               Imágenes
+  carteles/          Diseños de los carteles (para generar los PDF)
+  enviar.php         Envía el formulario de contacto por correo
+  enviar-ficha.php   Envía la ficha de afiliación por correo
+  .htaccess          Ajustes del servidor (es un archivo oculto; no borrarlo)
+
+Los correos de los formularios llegan a s.gral@sindicato-progresa.com.
+Para cambiar esa dirección, editar la línea $CORREO_ADMIN al principio
+de enviar.php y de enviar-ficha.php.
+
+
+2. CÓMO SUBIR CAMBIOS A LA WEB
+------------------------------
+  1. Entrar en https://www.one.com/admin/ con la cuenta del sindicato.
+  2. Ir a "Configuración de alojamiento" > "File Manager".
+  3. Entrar en la carpeta que corresponda (docs, img, js...).
+  4. Arrastrar el archivo nuevo. Si tiene EL MISMO NOMBRE que uno que
+     ya existe, aceptar reemplazarlo.
+  5. Abrir la web y comprobar el cambio. Si no se ve, recargar con
+     Cmd+Shift+R (Mac) o Ctrl+F5 (Windows).
+
+  Antes de cambiar algo, conviene guardar una copia del archivo
+  original por si hay que volver atrás.
+
+
+3. CAMBIOS FÁCILES (sin saber programar)
+----------------------------------------
+  - Cambiar un PDF o una imagen: subir el nuevo con el mismo nombre
+    exacto (mayúsculas, guiones y extensión incluidos).
+  - Cambiar un texto: abrir el .html con un editor de texto
+    (recomendado: Visual Studio Code, gratis), buscar la frase,
+    cambiarla con cuidado de no borrar lo que hay entre < >,
+    guardar y subir el archivo.
+  - Crear un cartel: en la web, "Zona administradores" (pide
+    contraseña). Sirve para descargar el cartel en PDF o imagen;
+    no lo publica en la web.
+
+
+4. CAMBIOS QUE NECESITAN A ALGUIEN TÉCNICO
+-----------------------------------------
+  - Añadir secciones o páginas nuevas (por ejemplo, ofertas).
+  - Calendario del año siguiente: añadir los festivos en
+    js/calendario.js (y en js/calendarios-ciudades.js para las otras
+    ciudades) y volver a generar los PDF con "sh carteles/generar.sh"
+    desde el Terminal de un Mac con Google Chrome instalado.
+  - Truco importante: cuando se cambia un archivo .css o .js, hay que
+    cambiar también el número "?v=..." con el que lo cargan las
+    páginas .html (por ejemplo js/main.js?v=20261215 -> ?v=20270110).
+    Si no, los navegadores siguen usando la versión vieja.
+
+
+5. NO TOCAR EN EL SERVIDOR (one.com)
+------------------------------------
+  - Las carpetas info, portfolio, onewebstatic y onewebmedia: son de
+    otras webs del sindicato (info.sindicato-progresa.com y
+    portfolio.sindicato-progresa.com).
+  - La carpeta web-antigua-2026-12-15: es la copia de seguridad de la
+    web anterior. No se puede ver desde internet.
+  - El archivo .htaccess: hace que las direcciones salgan limpias.
+
+
+6. PROBAR LA WEB EN EL ORDENADOR
+--------------------------------
+  Se puede abrir index.html con doble clic para ver cómo queda, pero
+  algunos enlaces del menú y los formularios solo funcionan en la web
+  de verdad (one.com). Para probarlo todo, lo mejor es subir el
+  cambio y mirarlo en https://sindicato-progresa.com.
+
+
+Web hecha en 2026 por María durante sus prácticas.

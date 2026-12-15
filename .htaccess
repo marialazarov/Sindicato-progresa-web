@@ -1,0 +1,50 @@
+#Options -Indexes
+Options -Indexes
+RedirectMatch 403 ^/wp-admin
+RedirectMatch 403 ^/wp-login\.php
+RedirectMatch 403 ^/wp-config\.php
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "geolocation=(), camera=(), microphone=()"
+
+<If " %{ENV:G1_RUNTIME} == 'static' ">
+    <If " -d %{REQUEST_FILENAME} || %{REQUEST_FILENAME} =~ /.*\.php$/ ">
+        Require all denied
+    </If>
+    <If " ! -f %{REQUEST_FILENAME} ">
+        <IfModule mod_rewrite.c>
+            RewriteEngine On
+            RewriteRule .* - [R=404,L]
+        </IfModule>
+    </If>
+</If>
+
+# ---------------------------------------------------------------
+# Direcciones limpias: /calendario en vez de /calendario.html
+# y / en vez de /index.html
+# ---------------------------------------------------------------
+<If "%{REQUEST_URI} == '/carteles'">
+    DirectorySlash Off
+</If>
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # /index.html  ->  /
+    RewriteCond %{THE_REQUEST} \s/+((?:[^?\s]*/)?)index\.html[?\s] [NC]
+    RewriteRule ^ /%1 [R=301,L,NE]
+
+    # /pagina.html  ->  /pagina   (los carteles internos se quedan como están)
+    RewriteCond %{REQUEST_URI} !^/carteles/ [NC]
+    RewriteCond %{THE_REQUEST} \s/+([^?\s]+)\.html[?\s] [NC]
+    RewriteRule ^ /%1 [R=301,L,NE]
+
+    # /carteles es a la vez página y carpeta: manda la página
+    RewriteRule ^carteles/$ /carteles [R=301,L]
+    RewriteRule ^carteles$ carteles.html [L]
+
+    # /pagina  ->  sirve pagina.html sin cambiar la dirección
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME}.html -f
+    RewriteRule ^(.+?)/?$ $1.html [L]
+</IfModule>

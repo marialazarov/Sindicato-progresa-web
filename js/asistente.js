@@ -17,22 +17,22 @@ const PREGUNTAS = [
     {
         pregunta: '¿Qué es PROGRESA?',
         claves: ['progresa', 'quienes sois', 'quienes son', 'vosotros'],
-        respuesta: 'PROGRESA es una organización sindical estatal, plural, democrática y autónoma, creada y dirigida por trabajadores. Somos independientes: sin mochilas políticas ni intereses ajenos. <a href="index.html#quienes-somos">Conócenos</a>.'
+        respuesta: 'PROGRESA es una organización sindical estatal, plural, democrática y autónoma, creada y dirigida por trabajadores. Somos independientes: sin mochilas políticas ni intereses ajenos. <a href="./#quienes-somos">Conócenos</a>.'
     },
     {
         pregunta: '¿Qué gano si me afilio?',
         claves: ['ventaja', 'beneficio', 'gano', 'por que afiliarme', 'servicios', 'en que me ayudais'],
-        respuesta: 'Al afiliarte tienes asesoramiento jurídico y sindical, información periódica sobre tus derechos y puedes participar en las decisiones del sindicato. Y, sobre todo, no estás solo si tienes un problema en el trabajo. <a href="index.html#servicios">Ver servicios</a>.'
+        respuesta: 'Al afiliarte tienes asesoramiento jurídico y sindical, información periódica sobre tus derechos y puedes participar en las decisiones del sindicato. Y, sobre todo, no estás solo si tienes un problema en el trabajo. <a href="./#servicios">Ver servicios</a>.'
     },
     {
         pregunta: '¿Cómo me afilio?',
         claves: ['afiliar', 'afilio', 'afiliacion', 'apuntar', 'apunto', 'unirme', 'alta', 'hacerme socio', 'ficha', 'nomina', 'domiciliar'],
-        respuesta: 'Rellena tu <a href="afiliacion.html">ficha de afiliación online</a> (por nómina o por banco), fírmala en la pantalla con el dedo o el ratón y envíala con un clic: nos llega al momento y recibes una copia en tu correo. Si prefieres que te llamemos, usa el <a href="index.html#afiliate">formulario de contacto</a>.'
+        respuesta: 'Rellena tu <a href="afiliacion">ficha de afiliación online</a> (por nómina o por banco), fírmala en la pantalla con el dedo o el ratón y envíala con un clic: nos llega al momento y recibes una copia en tu correo. Si prefieres que te llamemos, usa el <a href="./#afiliate">formulario de contacto</a>.'
     },
     {
         pregunta: '¿Cuánto cuesta afiliarse?',
         claves: ['cuanto cuesta', 'cuesta', 'precio', 'cuota', 'pagar', 'dinero', 'gratis'],
-        respuesta: 'La cuota mensual es de <strong>11 €</strong> (básica), <strong>9,50 €</strong> (reducida) o <strong>5 €</strong> para personas en paro y jubiladas. Por nómina se descuenta cada mes y por banco se cobra cada trimestre. Más información en <a href="afiliacion.html">Afiliación</a>.'
+        respuesta: 'La cuota mensual es de <strong>11 €</strong> (básica), <strong>9,50 €</strong> (reducida) o <strong>5 €</strong> para personas en paro y jubiladas. Por nómina se descuenta cada mes y por banco se cobra cada trimestre. Más información en <a href="afiliacion">Afiliación</a>.'
     },
     {
         pregunta: '¿Se entera mi empresa si me afilio?',
@@ -42,7 +42,7 @@ const PREGUNTAS = [
     {
         pregunta: '¿Me pueden despedir por afiliarme?',
         claves: ['represalia', 'castigar', 'despedir por afiliarme', 'miedo', 'problemas por afiliarme', 'discriminar'],
-        respuesta: 'No. Afiliarte es un derecho fundamental protegido por la Constitución y la Ley de Libertad Sindical. Un despido o un castigo por ese motivo es nulo. Si te pasa, <a href="index.html#contacto">contacta con nosotros</a>.'
+        respuesta: 'No. Afiliarte es un derecho fundamental protegido por la Constitución y la Ley de Libertad Sindical. Un despido o un castigo por ese motivo es nulo. Si te pasa, <a href="./#contacto">contacta con nosotros</a>.'
     },
     {
         pregunta: '¿Quién puede afiliarse?',
@@ -52,7 +52,7 @@ const PREGUNTAS = [
     {
         pregunta: 'Me han despedido, ¿qué hago?',
         claves: ['despido', 'despedido', 'despiden', 'echado', 'echan', 'finiquito', 'carta de despido'],
-        respuesta: '<strong>Date prisa:</strong> solo tienes 20 días hábiles para reclamar. No firmes el finiquito como "conforme" sin asesorarte (puedes poner "no conforme" junto a tu firma) y <a href="index.html#contacto">llámanos cuanto antes</a>. Más información en <a href="legislacion.html">Legislación</a>.'
+        respuesta: '<strong>Date prisa:</strong> solo tienes 20 días hábiles para reclamar. No firmes el finiquito como "conforme" sin asesorarte (puedes poner "no conforme" junto a tu firma) y <a href="./#contacto">llámanos cuanto antes</a>. Más información en <a href="legislacion">Legislación</a>.'
     },
     {
         pregunta: '¿Qué es un convenio colectivo?',
@@ -62,7 +62,7 @@ const PREGUNTAS = [
     {
         pregunta: '¿Qué permisos y excedencias tengo en mi convenio?',
         claves: ['mi convenio', 'excedencia', 'excedencias', 'seguridad privada', 'vigilante', 'residencia', 'residencias', 'libre disposicion', 'asuntos propios', 'permiso sin sueldo','boda', 'matrimonio', 'fallecimiento', 'mudanza'],
-        respuesta: 'Hemos resumido en tablas los permisos, excedencias y vacaciones de los convenios de <strong>seguridad privada</strong> y de <strong>residencias de la Comunidad de Madrid</strong>: <a href="convenios.html">ver permisos por convenio</a>. Si tu sector no aparece, pregúntanos y te ayudamos.'
+        respuesta: 'Hemos resumido en tablas los permisos, excedencias y vacaciones de los convenios de <strong>seguridad privada</strong> y de <strong>residencias de la Comunidad de Madrid</strong>: <a href="convenios">ver permisos por convenio</a>. Si tu sector no aparece, pregúntanos y te ayudamos.'
     },
     {
         pregunta: '¿Qué es un delegado sindical?',
@@ -72,12 +72,12 @@ const PREGUNTAS = [
     {
         pregunta: 'Vacaciones, jornada y permisos',
         claves: ['vacaciones', 'jornada', 'horas', 'horario', 'permiso', 'descanso', 'horas extra', 'registro'],
-        respuesta: 'Por ley tienes al menos 30 días naturales de vacaciones, un máximo de 40 horas semanales de media y permisos pagados por motivos familiares, mudanza y otros. Tu convenio puede mejorarlo. Lo explicamos en <a href="legislacion.html">Legislación</a> y, por sectores, en <a href="convenios.html">Convenios</a>.'
+        respuesta: 'Por ley tienes al menos 30 días naturales de vacaciones, un máximo de 40 horas semanales de media y permisos pagados por motivos familiares, mudanza y otros. Tu convenio puede mejorarlo. Lo explicamos en <a href="legislacion">Legislación</a> y, por sectores, en <a href="convenios">Convenios</a>.'
     },
     {
         pregunta: 'Festivos y calendario laboral',
         claves: ['festivo', 'fiesta', 'calendario', 'puente'],
-        respuesta: 'Puedes consultar todos los festivos de Madrid en nuestro <a href="calendario.html">calendario laboral</a>.'
+        respuesta: 'Puedes consultar todos los festivos de Madrid en nuestro <a href="calendario">calendario laboral</a>.'
     },
     {
         pregunta: '¿Qué es una huelga?',
@@ -103,7 +103,7 @@ const CHARLA = [
     },
     {
         claves: ['gracias', 'muchas gracias', 'genial', 'perfecto', 'vale', 'ok'],
-        respuesta: '¡De nada! Si te surge otra duda, aquí estoy. Y si prefieres hablar con una persona, <a href="index.html#afiliate">déjanos tu teléfono</a> y te llamamos.'
+        respuesta: '¡De nada! Si te surge otra duda, aquí estoy. Y si prefieres hablar con una persona, <a href="./#afiliate">déjanos tu teléfono</a> y te llamamos.'
     },
     {
         claves: ['adios', 'hasta luego', 'hasta pronto', 'chao', 'agur'],

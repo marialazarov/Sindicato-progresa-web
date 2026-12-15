@@ -43,7 +43,7 @@ const HTML_AVISO_COOKIES = `
     <div class="cookie-main">
         <p>
             Usamos cookies propias necesarias para el funcionamiento de la web y, si lo aceptas,
-            cookies de análisis para mejorarla. <a href="cookies.html">Más información</a>.
+            cookies de análisis para mejorarla. <a href="cookies">Más información</a>.
         </p>
         <div class="cookie-options" id="cookie-options" hidden>
             <div class="form-check form-switch">
