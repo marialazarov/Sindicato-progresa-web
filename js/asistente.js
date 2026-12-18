@@ -32,7 +32,7 @@ const PREGUNTAS = [
     {
         pregunta: '¿Cuánto cuesta afiliarse?',
         claves: ['cuanto cuesta', 'cuesta', 'precio', 'cuota', 'pagar', 'dinero', 'gratis'],
-        respuesta: 'La cuota mensual es de <strong>11 €</strong> (básica), <strong>9,50 €</strong> (reducida) o <strong>5 €</strong> para personas en paro y jubiladas. Por nómina se descuenta cada mes y por banco se cobra cada trimestre. Más información en <a href="afiliacion">Afiliación</a>.'
+        respuesta: 'La cuota mensual es de <strong>12 €</strong> (básica), <strong>10,50 €</strong> (reducida) o <strong>6 €</strong> para personas en paro y jubiladas. Por nómina se descuenta cada mes y por banco se cobra cada trimestre. Más información en <a href="afiliacion">Afiliación</a>.'
     },
     {
         pregunta: '¿Se entera mi empresa si me afilio?',

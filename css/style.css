@@ -789,6 +789,23 @@ section[id]   { scroll-margin-top: 90px; }
 .cdm-link { font-size: .88rem; font-weight: 600; margin-left: .6rem; white-space: nowrap; }
 @media print { .cdm { display: none !important; } }
 
+/* ---------- Portada: felicitación de Navidad ---------- */
+.felicitacion {
+    padding: 1.8rem 0;
+    background:
+        radial-gradient(rgba(255,255,255,.7) 1.5px, transparent 1.6px) 0 0 / 26px 26px,
+        linear-gradient(180deg, #DCE8F8 0%, #F3F7FD 100%);
+}
+.felicitacion-img {
+    display: block; max-width: 920px; margin: 0 auto;
+    border-radius: 14px; overflow: hidden;
+    box-shadow: 0 14px 36px rgba(11, 31, 77, .22);
+    transition: transform .2s ease;
+}
+.felicitacion-img:hover { transform: scale(1.01); }
+.felicitacion-img img { display: block; width: 100%; height: auto; }
+@media print { .felicitacion { display: none !important; } }
+
 /* ---------- Portada: Lotería de Navidad (colores del cartel) ---------- */
 .navidad {
     --granate: #8E3B46; --marron: #5B4636; --crema: #F4ECE5; --oro: #C9A15A;
